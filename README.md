@@ -1,6 +1,6 @@
-# 🛒 Buyo Shopping Cart
+# 🛒 Cartify Shopping Cart
 
-Buyo Shopping Cart is a simple yet elegant **React + Vite** e-commerce demo application that showcases essential shopping cart functionalities using **Context API** and **React Hooks**.  
+Cartify Shopping Cart is a simple yet elegant **React + Vite** e-commerce demo application that showcases essential shopping cart functionalities using **Context API** and **React Hooks**.  
 It allows users to browse products, add items to their cart, adjust quantities, and view total prices in real time.
 
 ---
@@ -45,17 +45,6 @@ src/
 
 ---
 
-## 🖥️ Demo Preview
-
-> Browse a few example products, add them to your cart, and manage quantities effortlessly.
-
-![App Screenshot](https://via.placeholder.com/800x400?text=Buyo+Shopping+Cart+Preview)
 
 ---
 
-## 🧰 Installation & Setup
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/yourusername/buyo-shopping-cart.git
-   ```
